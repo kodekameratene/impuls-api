@@ -1043,10 +1043,10 @@
     path-to-regexp "8.4.2"
     swagger-ui-dist "5.35.0"
 
-"@nestjs/testing@12.6.3":
-  version "12.6.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.6.3.tgz#3d0abdfc6766d1378a8b422db6ed2f38e5b412fa"
-  integrity sha512-nOdXJDZCoR7aH/3tBvuNS4VGPIAAIz5khNeQXHOLO6RBrvEg+wfx9fNyVZDog7UNtgWl1rb/CybyNvkaLpVeeA==
+"@nestjs/testing@12.7.3":
+  version "12.7.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.3.tgz#7b10e186ac82bdbaa2fa9e75727e4bd37e5b0bba"
+  integrity sha512-dZDRdWl8EkHjSr2weTRD6Q4Z/olT+wPFxoPHTb/IjAVgxCxnJroQVYVQQlgOqgLlbzS9ZhRLQgzR1fYJ739mtw==
   dependencies:
     tslib "2.9.1"
 
