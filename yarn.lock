@@ -981,10 +981,10 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@nestjs/common@12.6.3":
-  version "12.6.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.6.3.tgz#67c321d1ef6d82341770b7d5c942e9ff7a554967"
-  integrity sha512-JRVLUHcammshqrMzWBNRsGNkHUM6H7HG3dTlye60F67HogVJE3zKYs/6rtTljL68prerKqB0sinh6M9Ch8MyIQ==
+"@nestjs/common@12.7.6":
+  version "12.7.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.6.tgz#dc2edc29670eac60a3339efcb4871b1743cd2276"
+  integrity sha512-axI2hJGeunoKLQl4NA2edD95sVsWueJF24IrWbXSzJ0qT96sAW/x3qutxds6DXDiQad/AKdRUg+QM+QAmgqIVw==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
@@ -993,12 +993,13 @@
     load-esm "1.0.3"
     tslib "2.9.1"
 
-"@nestjs/core@12.6.3":
-  version "12.6.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.6.3.tgz#c44ce1fc99cc1a5b8ab62338ea3795c0b8a21047"
-  integrity sha512-q5wtXasSuBAlBbnNk542nvTZylTV5ew30hxNpzjbB4eA3kKjbHq+LBiNgSOjlin5gWE1f1C56Q8SI9qyU4XOKQ==
+"@nestjs/core@12.7.6":
+  version "12.7.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.7.6.tgz#ebdeff79b6cd3bff487bd751a47ca905313a0aac"
+  integrity sha512-m3Qi5Gmfp9fean2IuhSUHeemxPpYpmcrmRIXF3LYRpCMynFaWytJVhuIAJHrp68FswR2eQLPx0za619s391zgg==
   dependencies:
     uid "2.0.2"
+    "@standard-schema/spec" "1.1.0"
     fast-safe-stringify "2.1.1"
     iterare "1.2.1"
     path-to-regexp "8.4.2"
@@ -1019,10 +1020,10 @@
   resolved "https://registry.yarnpkg.com/@nestjs/passport/-/passport-7.1.5.tgz#b32fc0492008d73ebae4327fbc0012a738a83664"
   integrity sha512-Hu9hPxTdBZA0C4GrWTsSflzwsJ99oAk9jqAwpcszdFNqfjMjkPGuCM9QsVZbBP2bE8fxrVrPsNOILS6puY8e/A==
 
-"@nestjs/platform-express@12.6.3":
-  version "12.6.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.6.3.tgz#7757e50aa77bf7bfc88daab6880a79c89332da52"
-  integrity sha512-lvyUZbtp8VC7sksQHcUkLWJRlxyGvlYFptwZvQXcBw9r85MeX3XAJO/4ETQzFP4atxTIJ9qcT8prMESjmYv3xQ==
+"@nestjs/platform-express@12.7.6":
+  version "12.7.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.7.6.tgz#0c3a8a1fedb1bd7a87b84def32cba7f1dfbd5b6e"
+  integrity sha512-L7Q7sqzJQFUhOlArRkoW46T4Eqk+JZmN3S4Qj9Lca/d+16e8jNIWhIx0+NgypY6dGd76jkoRac6QLYsawCaReA==
   dependencies:
     cors "2.8.6"
     express "5.3.0"
