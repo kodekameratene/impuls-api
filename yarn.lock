@@ -2038,10 +2038,10 @@ bson@^1.1.4:
   resolved "https://registry.yarnpkg.com/bson/-/bson-1.1.4.tgz#f76870d799f15b854dffb7ee32f0a874797f7e89"
   integrity sha512-S/yKGU1syOMzO86+dGpg2qGoDL0zvzcb262G+gqEy6TgP6rt6z6qxSFX/8X6vLC91P7G7C3nLs0+bvDzmvBA3Q==
 
-bson@^7.3.2:
-  version "7.3.3"
-  resolved "https://registry.yarnpkg.com/bson/-/bson-7.3.3.tgz#c0183c023d02e81b528275129ef4b23ad7d449dd"
-  integrity sha512-oz3LwE3qGEhTCSyhzQRLY3Bj1NLOsjFMf6tcmY5J8M+3R7EVcmoBfSHWvjUK3yXCLDUsGpIuB3aQL4nDZ1EV/g==
+bson@^7.3.4:
+  version "7.4.0"
+  resolved "https://registry.yarnpkg.com/bson/-/bson-7.4.0.tgz#213007d4beb2d91dbf6961c8de1b95d211bff2d3"
+  integrity sha512-zFNJ0eg6BmjzPzZRrwJzh67B9BIRQglcfD9TLJen6hazs2OCBo8xzpRXhcAVhJF/L+7zUlyTgceVBszLqwiHOg==
 
 builtin-modules@^1.1.1:
   version "1.1.1"
@@ -4018,13 +4018,13 @@ mongodb@3.6.8:
   optionalDependencies:
     saslprep "^1.0.0"
 
-mongodb@~7.9:
-  version "7.9.1"
-  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.9.1.tgz#ed40b18d292d6065d58adb9284407e5909830d20"
-  integrity sha512-OWtk/bcf8tx4Qe6lB8OsMksOwGGhC2FH+zl5UNwE+L7uz2VQDhCcnJThAvInEaBrEDaSsUWlMRbuFR4/TjF44w==
+mongodb@~7.10:
+  version "7.10.1"
+  resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.10.1.tgz#b073fb294c8182de221eb94e5bacf4528530326e"
+  integrity sha512-U6YbQgk4cW3Rj0JfCK/aIqIYeJiQufvj4IsLPrNY4jNyBCbxkSkkiv+Jy5sEY6lx1iWSgKAbr2yS2EL1gTWOPg==
   dependencies:
     "@mongodb-js/saslprep" "^1.5.0"
-    bson "^7.3.2"
+    bson "^7.3.4"
     mongodb-connection-string-url "^7.0.2"
 
 mongoose-legacy-pluralize@1.0.2:
@@ -4050,14 +4050,14 @@ mongoose@*:
     sift "13.5.2"
     sliced "1.0.1"
 
-mongoose@9.13.7:
-  version "9.13.7"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.13.7.tgz#b6418895ecb98c317b80396cf4da3762b11f77f4"
-  integrity sha512-KnXe/X2uRQb+fYOP5dSMmtoA8TJlv+NIgvHwSvx/qdp2jIypntnYDncfN7MCNml+9Qz/Cy4osYCUXhlg0xjpsw==
+mongoose@9.14.2:
+  version "9.14.2"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.14.2.tgz#232af4a3948bc8f7a96b18a3e18e3b3ab97f1a17"
+  integrity sha512-q6TpICaUPyHzcraZywj3ifnvcr5lSOiVP7AqviV7KOK0nVC/0EJhzUc2rz/PxHEjtAQ4o/hrHaSvlMGrbvat5Q==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     kareem "3.4.1"
-    mongodb "~7.9"
+    mongodb "~7.10"
     mpath "0.9.0"
     mquery "6.0.1"
     ms "2.1.3"
